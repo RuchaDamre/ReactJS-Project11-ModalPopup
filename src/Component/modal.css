@@ -1,0 +1,58 @@
+main {
+    text-align: center;
+}
+
+.btn {
+    margin-top: 30px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgb(143, 30, 224);
+    color: White;
+}
+
+.container {
+    width: 50%;
+    margin: auto;
+    margin-top: 150px;
+    border: 2px solid rgb(3, 63, 43);
+}
+
+nav {
+    padding: 1px;
+    background-color: rgb(61, 146, 118);
+    position: relative;
+}
+
+.close-btn {
+    background-color: rgb(61, 146, 118);
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    right: 5%;
+    top: 5%;
+    color: white;
+    width: 7px;
+}
+
+.body {
+    padding: 20px;
+    background-color: white;
+}
+
+footer {
+    padding: 10px;
+    background-color: rgb(61, 146, 118);
+    font-weight: bold;
+}
+
+@media screen and (max-width:768px) {
+    .close-btn {
+        right: 8%;
+        top: 8%;
+    }
+
+    .container {
+        width: 75%;
+    }
+}
